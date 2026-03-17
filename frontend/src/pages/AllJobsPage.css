@@ -1,0 +1,46 @@
+.job {
+  border-radius: 8px;
+  width: 90%;
+  background: #D9D9D9;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.job_title {
+  font-size: 24px;
+  color: #363636;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.job_origin_104 {
+  font-size: 0.5em;
+  color: #000;
+  background-color: #ff9c1b;
+  font-weight: lighter;
+  border: 2px solid #BDBDBD;;     /* 內層邊框 */
+  outline: 2px solid #ff9c1b;   /* 外層邊框 */
+  width: 22px;
+  border-radius: 10%;
+}
+
+.company {
+  font-size: 18px;
+  color: #363636;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.address {
+  font-size: 20px;
+  color: #363636;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.salary {
+  font-size: 20px;
+  color: #363636;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
